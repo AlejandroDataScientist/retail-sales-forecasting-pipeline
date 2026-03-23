@@ -1,0 +1,16 @@
+{
+  "file": "data/raw/train.csv",
+  "rows": 1017209,
+  "columns": [
+    "Store",
+    "DayOfWeek",
+    "Date",
+    "Sales",
+    "Customers",
+    "Open",
+    "Promo",
+    "StateHoliday",
+    "SchoolHoliday"
+  ],
+  "sha256": "2336785056279bbfe2b7ae14018686db0e45ceaa35d0d279cb06bea3fb9de1c5"
+}

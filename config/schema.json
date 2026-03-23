@@ -1,0 +1,57 @@
+{
+  "dataset": "train.csv",
+  "version": "1.0",
+  "target": "Sales",
+  "columns": {
+    "Sales": {
+      "type": "int",
+      "nullable": false,
+      "description": "sale",
+      "min": 0
+    },
+    "Store": {
+      "type": "int",
+      "nullable": false,
+      "description": "store id"
+    },
+    "DayOfWeek": {
+      "type": "int",
+      "nullable": false,
+      "description": "",
+      "impute": "use the date"
+    },
+    "Date": {
+      "type": "datetime",
+      "nullable": false,
+      "description": ""
+    },
+    "Customers": {
+      "type": "int",
+      "nullable": false,
+      "description": "",
+      "min": 0
+    },
+    "Open": {
+      "type": "int",
+      "nullable": false,
+      "description": ""
+    },
+    "Promo": {
+      "type": "int",
+      "nullable": false,
+      "description": ""
+    },
+    "StateHoliday": {
+      "type": "str",
+      "nullable": false,
+      "description": "",
+      "impute": "0"
+    },
+    "SchoolHoliday": {
+      "type": "int",
+      "nullable": false,
+      "description": "",
+      "impute": 0
+    }
+  }
+}

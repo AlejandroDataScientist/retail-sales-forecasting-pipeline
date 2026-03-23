@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "selected_features": [
+    "Customers",
+    "Promo",
+    "Sales_lag_1",
+    "Sales_lag_7",
+    "Sales_lag_14",
+    "Sales_roll_mean_1"
+  ],
+  "target": "Sales"
+}

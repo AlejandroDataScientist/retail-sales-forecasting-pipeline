@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-02-24T22:06:50.024537",
+  "status": "OK",
+  "errors": [],
+  "results": {
+    "basic": {
+      "file": "data/raw/train.csv",
+      "rows": 1017209,
+      "columns": [
+        "Store",
+        "DayOfWeek",
+        "Date",
+        "Sales",
+        "Customers",
+        "Open",
+        "Promo",
+        "StateHoliday",
+        "SchoolHoliday"
+      ]
+    },
+    "date_info": {
+      "Date": {
+        "date_nulls": 0,
+        "min_date": "2013-01-01 00:00:00",
+        "max_date": "2015-07-31 00:00:00"
+      }
+    },
+    "duplicates": {
+      "duplicates": 155920
+    }
+  }
+}

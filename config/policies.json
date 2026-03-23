@@ -1,0 +1,19 @@
+{
+  "invalid_policy": {
+    "Sales": {
+      "below_min": "cap"
+    },
+    "Store": {
+      "below_min": "drop"
+    },
+    "DayOfWeek": {},
+    "Date": {},
+    "Customers": {
+      "below_min": "drop"
+    },
+    "Open": {},
+    "Promo": {},
+    "StateHoliday": {},
+    "SchoolHoliday": {}
+  }
+}
